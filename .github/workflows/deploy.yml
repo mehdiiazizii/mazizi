@@ -40,7 +40,6 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # مسیر پایه سایت در GitHub Pages (مثلاً /my-bro)
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       - name: SPA fallback
